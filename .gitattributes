@@ -1,0 +1,4 @@
+# Gallery pack files are checked by sha256: Git must never change their bytes (line endings).
+*.lollipop-motion -text
+*.lollipop-theme -text
+*.json text eol=lf

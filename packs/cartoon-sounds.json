@@ -1,0 +1,25 @@
+{
+  "id": "cartoon-sounds",
+  "kind": "sounds",
+  "name": "Cartoon",
+  "description": "Boings, bloops, pops and slide whistles. Browsing, but make it a cartoon.",
+  "author": "Lollipop",
+  "tags": [
+    "playful",
+    "fun",
+    "cartoon",
+    "silly"
+  ],
+  "version": "1.0.0",
+  "minLollipop": "1.0.0",
+  "preview": {
+    "sounds": [
+      "Cartoon · Tab open",
+      "Cartoon · Tab close",
+      "Cartoon · Stack",
+      "Cartoon · Tear off",
+      "Cartoon · Click",
+      "Cartoon · New tab page"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "soft-ui-sounds",
+  "kind": "sounds",
+  "name": "Soft UI",
+  "description": "Minimal, round and barely there: quiet tocks, soft air and one glassy chime. Made to disappear into your work.",
+  "author": "Lollipop",
+  "tags": [
+    "subtle",
+    "minimal",
+    "ui",
+    "premium"
+  ],
+  "version": "1.0.0",
+  "minLollipop": "1.0.0",
+  "preview": {
+    "sounds": [
+      "Soft UI · Tab open",
+      "Soft UI · Tab close",
+      "Soft UI · Click",
+      "Soft UI · Panel",
+      "Soft UI · Address bar",
+      "Soft UI · New tab page"
+    ]
+  }
+}

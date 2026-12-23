@@ -1,0 +1,25 @@
+{
+  "id": "retro-arcade-sounds",
+  "kind": "sounds",
+  "name": "Retro Arcade",
+  "description": "8-bit blips, coin-style pickups and power-ups, with the stepped volume of an old console.",
+  "author": "Lollipop",
+  "tags": [
+    "retro",
+    "8-bit",
+    "games",
+    "chiptune"
+  ],
+  "version": "1.0.0",
+  "minLollipop": "1.0.0",
+  "preview": {
+    "sounds": [
+      "Retro Arcade · Tab open",
+      "Retro Arcade · Tab close",
+      "Retro Arcade · Stack",
+      "Retro Arcade · Tear off",
+      "Retro Arcade · Click",
+      "Retro Arcade · New tab page"
+    ]
+  }
+}

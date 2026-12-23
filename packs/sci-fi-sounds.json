@@ -1,0 +1,25 @@
+{
+  "id": "sci-fi-sounds",
+  "kind": "sounds",
+  "name": "Sci-Fi",
+  "description": "Rising sweeps, holographic whooshes and bright pings, like a ship’s console.",
+  "author": "Lollipop",
+  "tags": [
+    "sci-fi",
+    "futuristic",
+    "synth",
+    "space"
+  ],
+  "version": "1.0.0",
+  "minLollipop": "1.0.0",
+  "preview": {
+    "sounds": [
+      "Sci-Fi · Tab open",
+      "Sci-Fi · Tab close",
+      "Sci-Fi · Tear off",
+      "Sci-Fi · Stack",
+      "Sci-Fi · Address bar",
+      "Sci-Fi · New tab page"
+    ]
+  }
+}

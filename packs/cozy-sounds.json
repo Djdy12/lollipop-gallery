@@ -1,0 +1,25 @@
+{
+  "id": "cozy-sounds",
+  "kind": "sounds",
+  "name": "Cozy",
+  "description": "Soft, warm and woody: felt taps, little wooden bars and gentle music-box chimes.",
+  "author": "Lollipop",
+  "tags": [
+    "warm",
+    "wood",
+    "calm",
+    "chimes"
+  ],
+  "version": "1.0.0",
+  "minLollipop": "1.0.0",
+  "preview": {
+    "sounds": [
+      "Cozy · Tab open",
+      "Cozy · Tab close",
+      "Cozy · Stack",
+      "Cozy · Panel",
+      "Cozy · Address bar",
+      "Cozy · New tab page"
+    ]
+  }
+}

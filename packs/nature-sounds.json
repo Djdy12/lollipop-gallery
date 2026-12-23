@@ -1,0 +1,25 @@
+{
+  "id": "nature-sounds",
+  "kind": "sounds",
+  "name": "Nature",
+  "description": "Water drops, rustling leaves, pebbles, wind gusts and birdsong, all synthesized from scratch.",
+  "author": "Lollipop",
+  "tags": [
+    "nature",
+    "water",
+    "birds",
+    "calm"
+  ],
+  "version": "1.0.0",
+  "minLollipop": "1.0.0",
+  "preview": {
+    "sounds": [
+      "Nature · Tab open",
+      "Nature · Tab close",
+      "Nature · Stack",
+      "Nature · Tear off",
+      "Nature · Address bar",
+      "Nature · New tab page"
+    ]
+  }
+}

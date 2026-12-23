@@ -1,0 +1,174 @@
+{
+  "lollipopGallery": 1,
+  "updated": "2026-12-18T04:49:04.462Z",
+  "packs": [
+    {
+      "id": "cartoon-sounds",
+      "kind": "sounds",
+      "name": "Cartoon",
+      "description": "Boings, bloops, pops and slide whistles. Browsing, but make it a cartoon.",
+      "author": "Lollipop",
+      "tags": [
+        "playful",
+        "fun",
+        "cartoon",
+        "silly"
+      ],
+      "version": "1.0.0",
+      "minLollipop": "1.0.0",
+      "preview": {
+        "sounds": [
+          "Cartoon · Tab open",
+          "Cartoon · Tab close",
+          "Cartoon · Stack",
+          "Cartoon · Tear off",
+          "Cartoon · Click",
+          "Cartoon · New tab page"
+        ]
+      },
+      "file": "packs/cartoon-sounds.lollipop-motion",
+      "bytes": 347508,
+      "sha256": "8f40445c8abf109f236aba3174babb76885040fb813cd6d461f6e1b6b0ff66c9"
+    },
+    {
+      "id": "cozy-sounds",
+      "kind": "sounds",
+      "name": "Cozy",
+      "description": "Soft, warm and woody: felt taps, little wooden bars and gentle music-box chimes.",
+      "author": "Lollipop",
+      "tags": [
+        "warm",
+        "wood",
+        "calm",
+        "chimes"
+      ],
+      "version": "1.0.0",
+      "minLollipop": "1.0.0",
+      "preview": {
+        "sounds": [
+          "Cozy · Tab open",
+          "Cozy · Tab close",
+          "Cozy · Stack",
+          "Cozy · Panel",
+          "Cozy · Address bar",
+          "Cozy · New tab page"
+        ]
+      },
+      "file": "packs/cozy-sounds.lollipop-motion",
+      "bytes": 672005,
+      "sha256": "be3d24be02f1c9c11a25c8872d038f50583af7e8768781e91de554f59955cc90"
+    },
+    {
+      "id": "nature-sounds",
+      "kind": "sounds",
+      "name": "Nature",
+      "description": "Water drops, rustling leaves, pebbles, wind gusts and birdsong, all synthesized from scratch.",
+      "author": "Lollipop",
+      "tags": [
+        "nature",
+        "water",
+        "birds",
+        "calm"
+      ],
+      "version": "1.0.0",
+      "minLollipop": "1.0.0",
+      "preview": {
+        "sounds": [
+          "Nature · Tab open",
+          "Nature · Tab close",
+          "Nature · Stack",
+          "Nature · Tear off",
+          "Nature · Address bar",
+          "Nature · New tab page"
+        ]
+      },
+      "file": "packs/nature-sounds.lollipop-motion",
+      "bytes": 468699,
+      "sha256": "6be0339c427e9ad102b94ef4bdb0aee4302e264e6076bceaa6a29df685673ab2"
+    },
+    {
+      "id": "retro-arcade-sounds",
+      "kind": "sounds",
+      "name": "Retro Arcade",
+      "description": "8-bit blips, coin-style pickups and power-ups, with the stepped volume of an old console.",
+      "author": "Lollipop",
+      "tags": [
+        "retro",
+        "8-bit",
+        "games",
+        "chiptune"
+      ],
+      "version": "1.0.0",
+      "minLollipop": "1.0.0",
+      "preview": {
+        "sounds": [
+          "Retro Arcade · Tab open",
+          "Retro Arcade · Tab close",
+          "Retro Arcade · Stack",
+          "Retro Arcade · Tear off",
+          "Retro Arcade · Click",
+          "Retro Arcade · New tab page"
+        ]
+      },
+      "file": "packs/retro-arcade-sounds.lollipop-motion",
+      "bytes": 209644,
+      "sha256": "ae92b0305cbb786f39218cca716475925afea7d0a32643256dba1cfebbb173f9"
+    },
+    {
+      "id": "sci-fi-sounds",
+      "kind": "sounds",
+      "name": "Sci-Fi",
+      "description": "Rising sweeps, holographic whooshes and bright pings, like a ship’s console.",
+      "author": "Lollipop",
+      "tags": [
+        "sci-fi",
+        "futuristic",
+        "synth",
+        "space"
+      ],
+      "version": "1.0.0",
+      "minLollipop": "1.0.0",
+      "preview": {
+        "sounds": [
+          "Sci-Fi · Tab open",
+          "Sci-Fi · Tab close",
+          "Sci-Fi · Tear off",
+          "Sci-Fi · Stack",
+          "Sci-Fi · Address bar",
+          "Sci-Fi · New tab page"
+        ]
+      },
+      "file": "packs/sci-fi-sounds.lollipop-motion",
+      "bytes": 770077,
+      "sha256": "d3dc9aa35c631842652d2b7b6ab4fa3925a1b03e5596360c08f1083dfdd283eb"
+    },
+    {
+      "id": "soft-ui-sounds",
+      "kind": "sounds",
+      "name": "Soft UI",
+      "description": "Minimal, round and barely there: quiet tocks, soft air and one glassy chime. Made to disappear into your work.",
+      "author": "Lollipop",
+      "tags": [
+        "subtle",
+        "minimal",
+        "ui",
+        "premium"
+      ],
+      "version": "1.0.0",
+      "minLollipop": "1.0.0",
+      "preview": {
+        "sounds": [
+          "Soft UI · Tab open",
+          "Soft UI · Tab close",
+          "Soft UI · Click",
+          "Soft UI · Panel",
+          "Soft UI · Address bar",
+          "Soft UI · New tab page"
+        ]
+      },
+      "file": "packs/soft-ui-sounds.lollipop-motion",
+      "bytes": 253529,
+      "sha256": "e7e6ba0ab5299217ef062422a0f8057a1f6056d79666edc8da2922e8c185e905"
+    }
+  ]
+}
